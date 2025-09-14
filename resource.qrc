@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/background.jpg</file>
+        <file>images/GameHome.png</file>
+        <file>images/q151020-01.png</file>
+        <file>images/style.png</file>
+        <file>chesscards/pc_weiqi.PNG</file>
+        <file>face/btn_avatar_a0.png</file>
+        <file>face/btn_avatar_a1.png</file>
+        <file>face/btn_avatar_a2.png</file>
+        <file>face/btn_avatar_a6.png</file>
+        <file>face/btn_avatar_a7.png</file>
+        <file>face/btn_avatar_a8.png</file>
+        <file>icon/slotwait.png</file>
+        <file>icon/avatar_69.png</file>
+        <file>icon/avatar_70.png</file>
+        <file>icon/avatar_71.png</file>
+        <file>icon/avatar_75.png</file>
+        <file>icon/avatar_76.PNG</file>
+        <file>icon/avatar_77.PNG</file>
+        <file>icon/avatar_12.png</file>
+    </qresource>
+</RCC>
